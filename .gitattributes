@@ -1,0 +1,2 @@
+# Preserve the exact script bytes used by Subresource Integrity.
+*.js text eol=lf
